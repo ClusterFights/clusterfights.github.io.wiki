@@ -1,4 +1,4 @@
-[[File:Wrathberry PII.JPG|thumb|Wrathberry PII core compute-engine, pre-wiring]]
+[[File:Wrathberry PII.JPG|Wrathberry PII core compute-engine, pre-wiring]]
 
 Wrathberry PII is the first descendent of the [[WRATHBerry_Pi]] line. Following the terrible loss of [[ClusterFights III]], the [[User:daniel.robert.lewis|steward]] of the [[Estate of Wrathberry]] plotted to construct a device with 4x the raw computing power of [[Mister Clustoffelees]].
 
