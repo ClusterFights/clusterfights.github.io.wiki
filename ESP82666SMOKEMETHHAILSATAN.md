@@ -14,9 +14,11 @@ MQTT with Raspberry Pi as broker and one or more ESP(32|8266) clients
 ## Software 
 
 `$ gcc -dumpmachine`
+
 `arm-linux-gnueabihf`
 
 `$ gcc -v`
+
 `Using built-in specs.`
 `COLLECT_GCC=gcc`
 `COLLECT_LTO_WRAPPER=/usr/lib/gcc/arm-linux-gnueabihf/6/lto-wrapper`
