@@ -66,7 +66,7 @@ Clusters that qualify for the ThreeBangers competitions cost <$250 BOM.
 === SuperMicro ===
 SuperMicro clusters are <$75. They're most likely microcontroller-based.
 
-* [[ESP82666SMOKEMETHHAILSATAN]]
+* [https://github.com/ClusterFights/ESP82666SMOKEMETHHAILSATAN ESP82666SMOKEMETHHAILSATAN]
 
 == Approaches ==
 
