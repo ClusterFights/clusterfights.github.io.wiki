@@ -1,4 +1,4 @@
-![Wrathberry PII core compute-engine, pre-wiring](assets/images/Wrathberry_PII.JPG")
+![Wrathberry PII core compute-engine, pre-wiring]("assets/images/Wrathberry_PII.JPG")
 
 Wrathberry PII is the first descendent of the
 [WRATHBerry\_Pi](WRATHBerry_Pi "wikilink") line. Following the terrible
