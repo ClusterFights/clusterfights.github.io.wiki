@@ -1,18 +1,24 @@
-Children of the beast rejoice!<br>
-This cluster is the only choice.<br>
-It is indeed a mighty stack<br>
-Which eats men's souls as a light snack<br>
-Although you shall lose, please don't be hatin'<br>
-Bow down before ESP82666SMOKEMETHHAILSATAN.
+# ESP82666SMOKEMETHHAILSATAN
+> Children of the beast rejoice!<br>
+> This cluster is the only choice.<br>
+> It is indeed a mighty stack<br>
+> Which eats men's souls as a light snack<br>
+> Although you shall lose, please don't be hatin'<br>
+> Bow down before ESP82666SMOKEMETHHAILSATAN.
 
-== Architecture ==
-=== Hardware ===
-=== Software ===
+## Architecture
+MQTT with Raspberry Pi as broker and one or more ESP(32|8266) clients
 
- <nowiki>$ gcc -dumpmachine
-arm-linux-gnueabihf</nowiki>
+## Hardware 
 
- <nowiki>$ gcc -v
+## Software 
+
+`$ gcc -dumpmachine`
+
+arm-linux-gnueabihf
+
+$ gcc -v
+
 Using built-in specs.
 COLLECT_GCC=gcc
 COLLECT_LTO_WRAPPER=/usr/lib/gcc/arm-linux-gnueabihf/6/lto-wrapper
