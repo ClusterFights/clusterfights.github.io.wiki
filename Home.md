@@ -1,10 +1,10 @@
 Are you a programmer or hardware hacker actively avoiding the problems of distributed systems? Yes, yes you are. No, no, shut up, you are. The sooner you can admit that, the sooner we can fix you.
 
-== What is ClusterFights? ==
+# What is ClusterFights?
 Okay, so maybe you know how to code, or have some electronics chops, maybe you're new to this and would like to learn... Now what's a cluster? How do you fight one? How do you learn this stuff? Is this even legal? Here's a breakdown of what ClusterFights is and what it can offer.
 
-=== The Pitch ===
-ClusterFights is an organization where members design, build, and deploy inexpensive, off-the-shelf, distributed supercomputers. We then use these supercomputers to solve unique programming challenges in a competitive environment, often with drinking involved. While our challenges are somewhat contrived and arbitrary, the software and hardware, and the skills used to make them, are applicable to [https://www.scalyr.com/blog/searching-1tb-sec-systems-engineering-before-algorithms/ many] [https://openpowerfoundation.org/2018-openpower-capi-and-opencapi-heterogeneous-computing-design-contest-build-your-own-super-processor/ real-world] [https://www.youtube.com/watch?v=ph-uq_B5TSI applications].
+## The Pitch
+ClusterFights is an organization where members design, build, and deploy inexpensive, off-the-shelf, distributed supercomputers. We then use these supercomputers to solve unique programming challenges in a competitive environment, often with drinking involved. While our challenges are somewhat contrived and arbitrary, the software and hardware, and the skills used to make them, are applicable to [many](https://www.scalyr.com/blog/searching-1tb-sec-systems-engineering-before-algorithms/) (real-world)[https://openpowerfoundation.org/2018-openpower-capi-and-opencapi-heterogeneous-computing-design-contest-build-your-own-super-processor/] (applications)[https://www.youtube.com/watch?v=ph-uq_B5TSI].
 
 "Cluster" is a very loose term here. It encompasses aspects of [https://en.wikipedia.org/wiki/Distributed_computing distributed systems], [https://en.wikipedia.org/wiki/Supercomputer high performance computing], [https://en.wikipedia.org/wiki/Parallel_computing highly parallel hardware] like [https://en.wikipedia.org/wiki/Field-programmable_gate_array FPGA]'s & [https://en.wikipedia.org/wiki/Graphics_processing_unit GPU]'s, and [https://en.wikipedia.org/wiki/Computer_architecture computer architecture]. It's an opportunity to learn about strange new ways to solve problems, get your hands dirty making real rigs writing your own software, and party with / talk trash to like-minded nerds like yourself.
 
