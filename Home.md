@@ -39,9 +39,10 @@ You've probably heard of Moore's Law and you've also probably heard that it's pr
 Each challenge page has (or should have) a script to generate a sample dataset, a script to generate a sample challenge, and a trivial non-optimized single-core solution.
 
 ### Ready
-* [Project Gutenberg MD5 Search](https://github.com/ClusterFights/gutenhash-challenge)
-* Hash Maze
-* Dungeon Master
+* [Gutenhash](https://github.com/ClusterFights/gutenhash-challenge)
+* [Dungeon Master](https://github.com/ClusterFights/dungeon-master-challenge)
+* [Hash Maze](https://github.com/ClusterFights/hash-maze-challenge)
+
 
 ### In Planning
 * Clustemón
